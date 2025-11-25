@@ -1,0 +1,23 @@
+# Python / FastAPI
+backend/venv/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+
+# Java / JSP
+frontend/bin/
+*.class
+*.project
+*.classpath
+*.settings/
+*.idea/
+*.iml
+
+# Temporary / OS files
+*.tmp
+*.swp
+.DS_Store

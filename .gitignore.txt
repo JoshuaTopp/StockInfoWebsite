@@ -1,0 +1,53 @@
+Last login: Thu Nov 20 18:55:48 on ttys000
+a17578@Mac ~ % ls
+3BitDownCount.circ		git
+4bitSubtractor.circ		Hw4Q1.circ
+7segmentdecoder.circ		Lab1.circ
+AlarmSystem.circ		Library
+Applications			logism
+cpsc280				Movies
+DBMSProject			Music
+Decoder1.circ			Pictures
+Desktop				PyCharmMiscProject
+Documents			requirements.txt
+Downloads			Setup Guide In-Editor Tutorial
+eclipse-workspace		Sites
+fullAdder.circ			user
+a17578@Mac ~ % cd Desktop
+a17578@Mac Desktop % ls
+AiModelPractice		StockInfoWebsite	Wallpapers
+MySQL			Unity Game Code		xCode
+a17578@Mac Desktop % cd StockInfoWebsite
+a17578@Mac StockInfoWebsite % ls
+Back_End	Front_End
+a17578@Mac StockInfoWebsite % touch .gitignore
+a17578@Mac StockInfoWebsite % ls
+Back_End	Front_End
+a17578@Mac StockInfoWebsite % cd .gitignore
+cd: not a directory: .gitignore
+a17578@Mac StockInfoWebsite % nano .gitignore
+
+  UW PICO 5.09                    File: .gitignore                    Modified  
+
+# Java / JSP
+frontend/bin/
+*.class               
+*.project   
+*.classpath
+*.settings/           
+*.idea/
+*.iml
+
+# Temporary / OS files
+*.tmp
+*.swp
+.DS_Store
+
+
+
+
+
+
+
+^G Get Help  ^O WriteOut  ^R Read File ^Y Prev Pg   ^K Cut Text  ^C Cur Pos   
+^X Exit      ^J Justify   ^W Where is  ^V Next Pg   ^U UnCut Text^T To Spell  
