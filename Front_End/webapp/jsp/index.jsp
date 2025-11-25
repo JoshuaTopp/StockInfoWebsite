@@ -4,12 +4,12 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>My Future Money Maker</title>
+    <title>Simple Stock Info Getter</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<h2>Welcome to My Future Money Maker</h2>
+<h2>Welcome to my first website project</h2>
 
 <!-- Stock search form -->
 <form method="get" action="${pageContext.request.contextPath}/jsp/index.jsp">
