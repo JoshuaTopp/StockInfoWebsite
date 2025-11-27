@@ -15,3 +15,8 @@ Current Features
 	•	Advanced visualizations and dashboards for trading insights.
 	•	User authentication and personalized portfolios.
 	•	Potential machine learning models for predictive analysis of stock and options movements.
+
+## ScreenShots 
+![AAPL Example](WebsitePhotos/AAPLStock.png)
+
+![MSFT Example](WebsitePhotos/MSFTStock.png)
