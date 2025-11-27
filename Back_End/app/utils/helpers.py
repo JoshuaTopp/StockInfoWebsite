@@ -41,8 +41,6 @@ def get_daily_stats(symbol: str):
         "total_volume": total_volume,
         "last_close": last_close,
         "open_price": open_price,
-        "52_week_high": week_52_high,
-        "52_week_low": week_52_low
     }
 
 

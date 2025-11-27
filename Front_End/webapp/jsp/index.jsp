@@ -41,8 +41,7 @@
         <p>Daily Low: $<%= stock.daily_low %></p>
         <p>Total Volume: <%= stock.total_volume %></p>
             <p>Open Price: $<%= stock.open_price %></p>
-            <p>52-Week High: $<%= stock.fifty_two_week_high %></p>
-            <p>52-Week Low: $<%= stock.fifty_two_week_low %></p>
+         
     </div>
 <% } else if (symbol != null) { %>
     <p>No data found for symbol "<%= symbol %>".</p>
