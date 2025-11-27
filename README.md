@@ -17,6 +17,6 @@ Current Features
 	•	Potential machine learning models for predictive analysis of stock and options movements.
 
 ## ScreenShots 
-![AAPL Example](WebsitePhotos/AAPLStock.png)
+![AAPL Example](Desktop/WebsitePhotos/AAPLStock.png)
 
-![MSFT Example](WebsitePhotos/MSFTStock.png)
+![MSFT Example](Desktop/WebsitePhotos/MSFTStock.png)
